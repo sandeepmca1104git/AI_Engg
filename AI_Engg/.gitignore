@@ -1,0 +1,8 @@
+# Environment files
+.env
+.env.*
+
+# Credentials files
+cred
+cred.*
+Cred.txt
