@@ -1,0 +1,9 @@
+uv run uvicorn backend.main_backend:app --app-dir src --reload
+uv add fastapi uvicorn pypdf python-docx pydantic
+
+uv run uvicorn main_backend:app --reload
+
+
+uv pip list
+uv run resume_parser.py
+uv sync
